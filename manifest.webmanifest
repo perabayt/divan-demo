@@ -1,0 +1,14 @@
+{
+  "name": "DİVAN · Belge Yönetimi",
+  "short_name": "DİVAN",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f8",
+  "theme_color": "#f3f5f8",
+  "icons": [
+    { "src": "uygulama/divan-kutu-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "uygulama/divan-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

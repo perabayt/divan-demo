@@ -1,0 +1,33 @@
+{
+  "surum": "2026-12-28-6dc1de3e56",
+  "gun": "2026-12-28",
+  "uretim": "2026-12-27T21:00:00.000Z",
+  "evrak": 25000,
+  "parcalar": [
+    {
+      "dosya": "evrak-0.json",
+      "kayit": 5000,
+      "bayt": 2015930
+    },
+    {
+      "dosya": "evrak-1.json",
+      "kayit": 5000,
+      "bayt": 2010060
+    },
+    {
+      "dosya": "evrak-2.json",
+      "kayit": 5000,
+      "bayt": 2019991
+    },
+    {
+      "dosya": "evrak-3.json",
+      "kayit": 5000,
+      "bayt": 2021204
+    },
+    {
+      "dosya": "evrak-4.json",
+      "kayit": 5000,
+      "bayt": 2013583
+    }
+  ]
+}
